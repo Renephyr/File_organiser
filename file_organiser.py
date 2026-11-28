@@ -1,44 +1,45 @@
-# Project Idea: File organizer
+"""
+Project Idea: File organizer
 
-# It is going to be a script, when we run it, it sorts and organizes file in different
-# folder accordingly. 
+It is going to be a script, when we run it, it sorts and organizes file in different
+folder accordingly. 
 
-# It should work automatically. Keep listening for a file dropping in some particular
-# locations, and then move them to the folder we want. 
-
-
-# 1. Something that always run
+It should work automatically. Keep listening for a file dropping in some particular
+locations, and then move them to the folder we want. 
 
 
-# Scope:
-#     - It will watch over some folder [input]
-#     - It will keep the files organized 
+1. Something that always run
 
 
-# abc
-#     - images
-#     - videos
-#     - pdfs
-#     - text files
-
-# We will implement notification which can toggled. 
+Scope:
+    - It will watch over some folder [input]
+    - It will keep the files organized 
 
 
-# How to implement:
+abc
+    - images
+    - videos
+    - pdfs
+    - text files
 
-# - How to watch over or listen to changes in a directory/folder in your file
-# system. 
+We will implement notification which can toggled. 
 
-# - file system API from python to get the file, move it to a different location in
-# the file system and then sort it out. 
 
-# - We need to show a menu to user so that they can select some defaults.
+How to implement:
+
+- How to watch over or listen to changes in a directory/folder in your file
+system. 
+
+- file system API from python to get the file, move it to a different location in
+the file system and then sort it out. 
+
+- We need to show a menu to user so that they can select some defaults.
+"""
 
 import shutil
 import time
 from pathlib import Path
 from watchdog.events import FileSystemEventHandler
-from watchdog.observers import Observer
 
 FOLDER_TYPES = {
     "images": {".jpg", ".jpeg", ".png", ".gif"},

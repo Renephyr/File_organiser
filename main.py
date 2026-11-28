@@ -48,7 +48,7 @@ except KeyboardInterrupt:
 
 observer.join()
 
-console.print("[bold green] File Organiser stoppped successfully![/bold green]")
+console.print("[bold green] File Organiser stopped successfully![/bold green]")
 
 
 # improve user_interface (create better cli interfaces python)
