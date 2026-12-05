@@ -9,7 +9,7 @@ from rich.panel import Panel
 
 console = Console()
 
-# Banner
+
 console.print(Panel(
     "[bold cyan]FILE ORGANISER[/bold cyan]\n"
     "[white]Your personal file management system[/white]",
@@ -18,11 +18,9 @@ console.print(Panel(
 
 console.print("\n[bold green]Welcome to File Organiser![/bold green]")
 
-# Get folder paths
 src = input("\nEnter the folder you want to watch: ")
 dst = input("Enter the destination folder: ")
 
-# Create handler and observer
 event_handler = MyHandler(dst)
 observer = Observer()
 observer.schedule(event_handler, src, recursive=True)
@@ -49,7 +47,3 @@ except KeyboardInterrupt:
 observer.join()
 
 console.print("[bold green] File Organiser stopped successfully![/bold green]")
-
-
-# improve user_interface (create better cli interfaces python)
-# add a banner as well
